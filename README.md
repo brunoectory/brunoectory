@@ -11,7 +11,7 @@ Sou Desenvolvedor Full Stack com sólida atuação no desenvolvimento de sistema
 - 🔭 **Atualmente desenvolvendo:** Plataformas de comunicação em larga escala, bots conversacionais e microsserviços integrados a WhatsApp, WebChat e WebSockets.
 - ⚡ **Foco técnico:** Escalabilidade, concorrência de mensagens, código limpo e arquitetura modular.
 - 💬 **Principais competências:** Node.js, React, TypeScript, Docker, MongoDB, Redis e Java.
-- 📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/bruno-ectory-535892174) • [brunoectoryy@gmail.com](mailto:brunoectoryy@gmail.com)
+- 📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/bruno-ectory) • [brunoectoryy@gmail.com](mailto:brunoectoryy@gmail.com)
 
 ---
 
@@ -68,7 +68,7 @@ Sou Desenvolvedor Full Stack com sólida atuação no desenvolvimento de sistema
 ## 📬 Conecte-se comigo
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/bruno-ectory-535892174" target="_blank">
+  <a href="https://www.linkedin.com/in/bruno-ectory" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:brunoectoryy@gmail.com" target="_blank">
