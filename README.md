@@ -8,9 +8,9 @@
 
 Sou Desenvolvedor Full Stack com sólida atuação no desenvolvimento de sistemas escaláveis, plataformas de atendimento multicanal e ecossistemas distribuídos. Atuo de ponta a ponta: da concepção de regras de negócio, modelagem de banco de dados e APIs REST/WebSockets no backend, até interfaces modernas, responsivas e intuitivas no frontend.
 
-- 🔭 **Atualmente desenvolvendo:** Plataformas de comunicação em larga escala, bots conversacionais e microsserviços integrados a WhatsApp, WebChat e WebSockets.
+- 🔭 **Atualmente desenvolvendo:** Plataformas de comunicação em larga escala, bots conversacionais, microsserviços integrados a WhatsApp/WebSockets e assistentes de voz com IA (Android + Gemini).
 - ⚡ **Foco técnico:** Escalabilidade, concorrência de mensagens, código limpo e arquitetura modular.
-- 💬 **Principais competências:** Node.js, React, TypeScript, Docker, MongoDB, Redis e Java.
+- 💬 **Principais competências:** Node.js, React, TypeScript, Kotlin, Android, Docker, MongoDB, Redis e IA Generativa (Gemini).
 - 📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/bruno-ectory) • [brunoectoryy@gmail.com](mailto:brunoectoryy@gmail.com)
 
 ---
@@ -21,9 +21,17 @@ Sou Desenvolvedor Full Stack com sólida atuação no desenvolvimento de sistema
 <p align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+</p>
+
+### 📱 Mobile & Inteligência Artificial
+<p align="left">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
 </p>
 
 ### 💻 Frontend
